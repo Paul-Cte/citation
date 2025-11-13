@@ -1,0 +1,31 @@
+* {
+    margin: 0%;
+    padding:0%;
+}
+
+html{
+    scroll-behavior: smooth;
+  }
+
+html,body{
+    height: 100%;
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: rgb(40, 40, 40);
+}
+main{
+    flex-grow:1;
+}
+
+footer{
+    flex-basis: 100px;
+    flex-shrink: 0;
+    background-color:#e66465;    
+}
+
+
